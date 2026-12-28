@@ -83,7 +83,7 @@ Dá para trocar, corrigir ou acrescentar perguntas. Por exemplo, você pode adap
 
 Faça uma cópia do arquivo antes de mexer: uma vírgula fora do lugar impede o jogo de abrir.
 
-O `README.md` documenta o jogo inteiro: classes, combate, dungeons, chefões, economia, multijogador e arquitetura.
+O [`docs/DOCUMENTACAO.md`](docs/DOCUMENTACAO.md) documenta o jogo inteiro: classes, combate, dungeons, chefões, economia, multijogador e arquitetura.
 
 **Testes automáticos:** depois de mexer no código, rode os testes da pasta `testes`. Os comandos estão no README.
 
